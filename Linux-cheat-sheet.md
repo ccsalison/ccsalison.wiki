@@ -46,9 +46,30 @@
 # System Admin Use
 
 ## Cat command
+* default: std output of file content to CLI
 * File creation `cat > <file>`
-* `cat <file1> > <file2>`
+* `cat <file1> > <file2>`\
 `>` std output of <file1> is directed to <file2> aka copy content of <file1> into <file2>
-
+* `cat >> <file>`\
+Whatever that was input by user after hitting ENTER, will be append to the end of <file>.
 * `cat <file3> >> <file4>`\
 `>>` appends content of <file3> at the end of <file4>
+
+## MISC
+
+### `more` vs `less`
+* `more` forward movement viewing of file but `less` supports both forward and backward viewing movement.
+* `less` doesn't read entire input file before starting. Hence, `less` start up faster than `vi` for large input files.
+
+### Check disk space
+`df -h .`
+> `-h` human readable
+
+### History
+`history` or look up `.history` file
+
+### uname
+* prints system information
+* `-a` prints `-s`(Kernel name), `-n`(nodename), `-r`(kernel release), `v`(kernel version), `-m`(machine hardware name), `-p`, `-i`, `-o`(OS name)\
+* `-r` prints kernel release
+
