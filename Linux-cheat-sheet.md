@@ -44,3 +44,11 @@
 `ln -sfn <destination> <source>`
 
 # System Admin Use
+
+## Cat command
+* File creation `cat > <file>`
+* `cat <file1> > <file2>`
+`>` std output of <file1> is directed to <file2> aka copy content of <file1> into <file2>
+
+* `cat <file3> >> <file4>`\
+`>>` appends content of <file3> at the end of <file4>
