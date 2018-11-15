@@ -1,6 +1,6 @@
 Welcome to the ccsalison wiki!
 
 ## Key
-∵ Since/Because
-∴ Hence/Therefore
-→ Which causes
+∵ Since/Because\
+∴ Hence/Therefore\
+→ Which causes\
