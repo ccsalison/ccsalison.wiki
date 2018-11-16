@@ -1,3 +1,4 @@
+# Fundamentals
 * **Purpose of DFT**: to place "hardware hooks" on die to enable quality-reliability measurement
 * quality goals met
 * meet cost-of-test goals
@@ -28,31 +29,57 @@
 ## Fault modeling
 * Translation of physical defects to a mathematical construct that can be replicated and understood by a software simulator for the purpose of providing a metric for quality measurement.
 
-## DC Fault models
-### Single-stuck-at fault
+### DC Fault models
+**Single-stuck-at fault**
 * DC(static) approximation whereby all failures are represented as an individual gate-level pin port or wire net connection that acts as if it were shorted to Vdd or Vss
 * Assumption: requires that only one fault exist at a time during any analysis
 * applied regardless f or time domain considerations
 * Will cause Boolean gate error → failure
 * Observation of the voltage value representing Boolean logic
 
-## AC Fault models
-### Transition delay fault model
+### AC Fault models
+**Transition delay fault model**
 * similar to DC single-stuck-at fault, applies on the slow-to-rise (0-1 transition) or the slow-to-fall (1-0 transition) transitions
 
-### Path delay fault model
+**Path delay fault model**
 * sum of combinational gate transition delays along an identified circuit path
 
-## Current-based fault models
-### Pseudo-stuck-at fault model
+### Current-based fault models
+**Pseudo-stuck-at fault model**
 * Iddg test
 * drive the fault effect to the output of a gate and observe event by measuring current of the supply or return current being used by the device
 * quiescent current measurement is effective ∵ non-switching gates can be modeled as only  using quiescent or diode reverse current-the leakage current used by a static non-switching device should be very low (the sum of the reverse currents for the number of transistors on the device), any active bridging, shorts, and some open defects should result in a current measurement that is an order-of-magnitude greater than the "quiescent current rating" (leakage)
 
-### Toggle fault model
+**Toggle fault model**
 * toggle model=ability to place every net, node, and gate connection to a logic 1 or 0
 * no driving values to an observe point
 
-### Quiet vector selection
+**Quiet vector selection**
 * requirement for fault models used for I measurement technique:
 > design must be in static or quiet state during observation (no active I sources and sinks/pullup and pulldown logic that can compromise the detection of fault) ∵ quiescent I can be very low ≈ 10µA
+
+## Types of testing
+Test style
+1. broad/parallel: functional testing
+2. serial scan: structural testing
+3. built-in self-test (BIST): exhaustive testing
+
+**Functional testing**
+* verify model/logic behaves as intended: logic, timing standard, power consumption
+* = design verification test
+
+**Structural testing**
+* be done with reliance on the static stuck-at fault model
+
+**Combination exhaustive and pseudo-exhaustive testing
+* vectors applied without understanding of the circuit
+
+**Full exhaustive testing**
+* apply all possible combinational value to input
+* may be applied for characterization purposes without understanding the circuit
+
+## Pin Timing
+* Input setup time: time the signal must arrive and be stable before the clock edge to ensure capture
+* Input hold time: time the signal must remain stable after the clock edge to ensure that capture is stable
+* Output valid time: time the signal takes to be valid (or tristated) and stable on the output after clock edge
+* Output hold time: time that the signal remains available after output valid so that it can be used
