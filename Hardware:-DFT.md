@@ -46,7 +46,7 @@
 
 ### Current-based fault models
 **Pseudo-stuck-at fault model**
-* Iddg test
+* Iddq test (apply a state and stop the clock and measure the leakage or Iddq)
 * drive the fault effect to the output of a gate and observe event by measuring current of the supply or return current being used by the device
 * quiescent current measurement is effective ∵ non-switching gates can be modeled as only  using quiescent or diode reverse current-the leakage current used by a static non-switching device should be very low (the sum of the reverse currents for the number of transistors on the device), any active bridging, shorts, and some open defects should result in a current measurement that is an order-of-magnitude greater than the "quiescent current rating" (leakage)
 
@@ -81,5 +81,20 @@ Test style
 ## Pin Timing
 * Input setup time: time the signal must arrive and be stable before the clock edge to ensure capture
 * Input hold time: time the signal must remain stable after the clock edge to ensure that capture is stable
-* Output valid time: time the signal takes to be valid (or tristated) and stable on the output after clock edge
+* Output **valid** time: time the signal takes to be valid (or tristated) and stable on the output after clock edge
 * Output hold time: time that the signal remains available after output valid so that it can be used
+
+# ATPG Fundamentals
+Library support→Netlist conditioning→Observe point assessment→Vector generation/simulation→vector compression→vector writing
+
+# Scan architecture and techniques
+
+**Scan testing** is the process of using a scan architecture to conduct testing and is a structured methodology because it is standardized, repeatable, and easily automate-able. An optimized test architecture used for structural test; meanwhile, ATPG to create "high fault coverage" vectors.
+
+**Functional test**: application of functional, operational, or behavioral vectors to a circuit under test.\
+ie. Some mixed circuit with combination inputs and sequential depth (requires clocking)
+
+**Scan effective circuit** 
+* optimization for most ATPG tools that converts the sequential design description into a combination-only circuit.
+* direct access to internal nodes by converting every ff to at least a pair of test points
+* ATPG tools can assume sequential elements are not in the circuit, but only control and observe points exist. Simulation/rule checking was done to ensure scan load-unload occur correctly, and functional sample operation involving the now-absent ff is understood.
