@@ -94,3 +94,29 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### top
 * displays dynamic real-time view of running system
+
+### passwd
+* change password information
+
+### xlock
+* lock server until password being key in
+
+### chown
+* change owner
+
+### chmod
+* change each file mode
+
+### grep (globally search a regex and print)
+* case sensitive
+* searching a pattern within a file
+
+### find
+* search for files and directories at system level
+
+### lsof (list of open files)
+
+### telnet
+* command used for interactive communication with another host using TELNET  protocol
+* default port number 23
+
