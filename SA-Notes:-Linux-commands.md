@@ -126,3 +126,7 @@ U = Interface is up.
 
 ## Good references
 [netstat](http://www.tldp.org/LDP/nag2/x-087-2-iface.netstat.html)
+
+## MISC
+1. What alphabets(s) is/are not parameter for `ls`? \
+e,j,y
