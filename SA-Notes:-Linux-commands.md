@@ -47,6 +47,9 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 * prints foreground job(s)\
 * %job_id in integer bring that job to foreground, ie. `fg 1`
 
+### jobs
+* list jobs that are currently running or suspended in the background
+
 ### top
 * displays dynamic real-time view of running system
 
@@ -114,19 +117,42 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### ifconfig
 * Flg
-B = A broadcast address has been set.\
-L = This interface is a loopback device.\
-M = Supports multicast\
-O = ARP is turned off for this interface.\
-P = This is a point-to-point connection.\
-R = Interface is running.\
-U = Interface is up.
+> B = A broadcast address has been set.\
+> L = This interface is a loopback device.\
+> M = Supports multicast\
+> O = ARP is turned off for this interface.\
+> P = This is a point-to-point connection.\
+> R = Interface is running.\
+> U = Interface is up.
+
+### man
+* see who's log on
+
+### uptime
+* tell how long the system has been running
+
+### tty
+* print the file name of the terminal connected to standard input
 
 
+# Piping
+### bc/expr
+* basic calculator
 
-## Good references
-[netstat](http://www.tldp.org/LDP/nag2/x-087-2-iface.netstat.html)
+### wc
+* word count
 
-## MISC
+### fuser
+* identify processes using files or sockets *(ipv4/6)
+
+
+# MISC
 1. What alphabets(s) is/are not parameter for `ls`? \
 e,j,y
+
+2. What's my system default page size?
+`getconf PAGESIZE`
+
+
+# Good references
+[netstat](http://www.tldp.org/LDP/nag2/x-087-2-iface.netstat.html)
