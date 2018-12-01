@@ -92,3 +92,37 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### curl
 * tool to transfer data from/to a server using one of the supported protocols
+
+### netstat
+* print network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
+
+### watch 
+* execute program periodically, showing output fullscreen, `-n` for intervals in seconds
+
+### free
+* display amount of free and used memory in the system
+
+### kill9
+* forcefully kill
+
+### pgrep, pkill
+* look up or signal processes based on name and other attributes
+
+### kill vs killall
+* `kill` kill process with PID
+* `killall` kill process with name
+
+### ifconfig
+* Flg
+B = A broadcast address has been set.\
+L = This interface is a loopback device.\
+M = Supports multicast\
+O = ARP is turned off for this interface.\
+P = This is a point-to-point connection.\
+R = Interface is running.\
+U = Interface is up.
+
+
+
+## Good references
+[netstat](http://www.tldp.org/LDP/nag2/x-087-2-iface.netstat.html)
