@@ -120,3 +120,14 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 * command used for interactive communication with another host using TELNET  protocol
 * default port number 23
 
+### man -k
+`apropos` 
+
+### More lookup commands
+`which` `whereis` `locate` `findutils`
+
+### wget
+* non-interactive network downloader
+
+### apt-get
+* APT package util
