@@ -86,3 +86,9 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### apt-get
 * APT package util
+
+### ls
+* has all alphabets as parameter except j,e,y
+
+### curl
+* tool to transfer data from/to a server using one of the supported protocols
