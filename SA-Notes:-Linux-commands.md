@@ -98,6 +98,10 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### netstat
 * print network connections, routing tables, interface statistics, masquerade connections, and multicast memberships
+* network socket, listening, ports, 
+> `-t` TCP
+> `-u` UDP
+> `-l` only listening sockets
 
 ### watch 
 * execute program periodically, showing output fullscreen, `-n` for intervals in seconds
@@ -116,6 +120,9 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 * `killall` kill process with name
 
 ### ifconfig
+* interface config
+* eth0: ethernet
+* lo: loopback
 * Flg
 > B = A broadcast address has been set.\
 > L = This interface is a loopback device.\
@@ -125,6 +132,9 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 > R = Interface is running.\
 > U = Interface is up.
 
+### ip addr show
+* newer version of `ifconfig`
+
 ### man
 * see who's log on
 
@@ -133,7 +143,6 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 
 ### tty
 * print the file name of the terminal connected to standard input
-
 
 # Piping
 ### bc/expr
@@ -145,6 +154,10 @@ Whatever that was input by user after hitting ENTER, will be append to the end o
 ### fuser
 * identify processes using files or sockets *(ipv4/6)
 
+### du -sh <directory name>
+* check size of directory's contents on disk
+> `-h`: human readable
+> `-s`: separate directories
 
 # MISC
 1. What alphabets(s) is/are not parameter for `ls`? \
@@ -152,6 +165,8 @@ e,j,y
 
 2. What's my system default page size?
 `getconf PAGESIZE`
+
+3. `ipconfig -s` = `netstat -i`
 
 
 # Good references
