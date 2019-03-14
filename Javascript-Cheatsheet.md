@@ -32,6 +32,13 @@
 * `\"`
 * single quotes will be escaped
 
+### Functions
+`function myAdd(){`\
+`  console.log("Hi);`\
+`}`\
+\
+`myAdd();`
+
 # Concepts
 
 ## Data types
