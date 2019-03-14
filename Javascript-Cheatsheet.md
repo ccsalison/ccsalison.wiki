@@ -1,8 +1,11 @@
 # Syntax
+
+* camelCase
+
 `//` in line comments \
 `/*   */` multi-line comment
 
-**Ways to declare variable** 
+### Ways to declare variable
 * `var myName = "Beau";`
 >-declare a variable `myName` and initialized/assigning to string `Beau`\
 >-globally throughout the whole program
@@ -10,6 +13,24 @@
 >-only within the scope where you declare that
 * `const pi =3.14;`
 - constant, variable that can never change
+
+`console.log(a)` print variable a, if a is a variable, will print the value
+
+### Concatenate strings
+> `var c = "I am a";` \
+> `c = c + " String!";` \
+> I am a String!
+
+### Incrementing/Decrementing
+`myVar = myVar -1;` \
+`myVar--;`
+
+### Compound addition
+`a += 12;` same as `a = a + 12;`
+
+### Escape characters
+* `\"`
+* single quotes will be escaped
 
 # Concepts
 
@@ -32,3 +53,5 @@
 **Or (||)**
 * If the first operand is truthy, return it. Otherwise, return the second operand.
 
+# Javascript Libraries
+`<variable>.length` find length of string
