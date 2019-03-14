@@ -68,13 +68,21 @@
 
 ## Switch
 * Uses strict equality-cares about type
-
 `case 1: `\
 __`<do something>`\
 __`break;`\
 `default:`\
 __`<do something>`\
 __`break;`
+
+## Objects
+`var myObject = {`\
+__`"myProperty": "myValue"`\
+__`"my property": "my value"`\
+`};`
+
+`myObject.myProperty` accessing the property value in the myObject with dot notation
+`myObject["my property"]` accessing the property value in the myObject with bracket notation, needs quotes (single or double is fine)
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
