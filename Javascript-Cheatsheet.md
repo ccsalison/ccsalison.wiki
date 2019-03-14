@@ -64,6 +64,17 @@
 ### Nested array/multi-dimensional array
 `var myArray = [["James",20],["Alison",18]]` \
 `console.log(myArray[0][0])` prints James
+`muFunction(myArray);` passing array into a function
+
+## Switch
+* Uses strict equality-cares about type
+
+`case 1: `\
+__`<do something>`\
+__`break;`\
+`default:`\
+__`<do something>`\
+__`break;`
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
@@ -73,3 +84,4 @@
 * `newArray.pop();` pops last element/array from the (multi-dimensional) array
 * `newArray.shift();` pops first element/array from the (multi-dimensional) array
 * `newArray.unshift(["Good"]);` pushes the word Good into the beginning of the array
+* `JSON.stingify()` change array into string so that can be printed on screen
