@@ -34,7 +34,7 @@
 
 # Concepts
 
-### Data types
+## Data types
 * `undefined`
 * `null` nothing
 * `boolean`
@@ -53,5 +53,16 @@
 **Or (||)**
 * If the first operand is truthy, return it. Otherwise, return the second operand.
 
+## Array
+### Nested array/multi-dimensional array
+`var myArray = [["James",20],["Alison",18]]` \
+`console.log(myArray[0][0])` prints James
+
 # Javascript Libraries
-`<variable>.length` find length of string
+* `<variable>.length` find length of string \
+
+## Array
+* `newArray.push(["Good"]);` pushes the word Good into the end of the array
+* `newArray.pop();` pops last element/array from the (multi-dimensional) array
+* `newArray.shift();` pops first element/array from the (multi-dimensional) array
+* `newArray.unshift(["Good"]);` pushes the word Good into the beginning of the array
