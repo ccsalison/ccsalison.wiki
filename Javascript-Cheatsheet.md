@@ -81,8 +81,10 @@ __`"myProperty": "myValue"`\
 __`"my property": "my value"`\
 `};`
 
-`myObject.myProperty` accessing the property value in the myObject with dot notation
-`myObject["my property"]` accessing the property value in the myObject with bracket notation, needs quotes (single or double is fine)
+`myObject.myProperty` accessing the property value in the myObject with dot notation\
+`myObject["my property"]` accessing the property value in the myObject with bracket notation, needs quotes (single or double is fine)\
+`myObject.newProperty`adding a new property in myObject\
+`delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
@@ -93,3 +95,4 @@ __`"my property": "my value"`\
 * `newArray.shift();` pops first element/array from the (multi-dimensional) array
 * `newArray.unshift(["Good"]);` pushes the word Good into the beginning of the array
 * `JSON.stingify()` change array into string so that can be printed on screen
+* `myObject.hasOwnProperty()` 
