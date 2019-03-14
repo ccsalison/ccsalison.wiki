@@ -64,7 +64,8 @@
 ### Nested array/multi-dimensional array
 `var myArray = [["James",20],["Alison",18]]` \
 `console.log(myArray[0][0])` prints James
-`muFunction(myArray);` passing array into a function
+`muFunction(myArray);` passing array into a function\
+`var ourArray = [];`initialize `ourArray` as an empty array
 
 ## Switch
 * Uses strict equality-cares about type
@@ -81,10 +82,10 @@ __`"myProperty": "myValue"`\
 __`"my property": "my value"`\
 `};`
 
-`myObject.myProperty` accessing the property value in the myObject with dot notation\
-`myObject["my property"]` accessing the property value in the myObject with bracket notation, needs quotes (single or double is fine)\
-`myObject.newProperty`adding a new property in myObject\
-`delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
+* `myObject.myProperty` accessing the property value in the myObject with dot notation
+* `myObject["my property"]` accessing the property value in the myObject with bracket notation, needs quotes (single or double is fine). **Bracket notation has to be used when there is space in the object**.
+* `myObject.newProperty`adding a new property in myObject
+* `delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
