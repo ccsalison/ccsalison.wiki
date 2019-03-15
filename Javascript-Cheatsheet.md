@@ -88,11 +88,32 @@ __`"my property": "my value"`\
 * `myObject.newProperty`adding a new property in myObject
 * `delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
+### Use destructuring assignment to assign variables from objects
+
+
 ## Conditional (Ternary) Operator
 `return <condition> ? <true case> : <false case>;`
 
+## Function
+### Anonymous function
+`var myFunc = function(){<...>}` same as `var myFunc = () =>{<...>}`
+
+## Rest operator
+`function myFunc(...args)`passing variable number of parameters into function
+
+## Spread operator
+* By default `arr2 = arr1` means assigning `arr2` as `arr1` by reference, changing `arr1` will reflect on `arr2`
+use the spread operator to evaluate arrays in-place\
+`arr2 = [...arr1]` means `arr2` is a copy of content of `arr1`
+
 ## Return
 `return <something exist> || <if something DNE>`
+
+## Error handling
+* `try{}` test a block of codes for error
+* `catch{}` lets you handle the error
+* `finally{}` lets you execute code after trying catch regardless of the results, will always run
+* `throw{}` lets you create custom errors
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
@@ -100,6 +121,7 @@ __`"my property": "my value"`\
 * `Math.floor(Math.random() * 20);` generates random whole number between 0 to 19\
 * `parseInt();`takes a string and return an integer\
 * `parseInt( str, <base>);`takes a string and return an integer with <base>\
+* `Object.freeze(<object wanted to freeze or not want it to be mutable);`
 
 ## Array
 * `newArray.push(["Good"]);` pushes the word Good into the end of the array
