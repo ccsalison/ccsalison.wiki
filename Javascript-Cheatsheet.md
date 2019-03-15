@@ -89,6 +89,11 @@ __`"my property": "my value"`\
 * `delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
 ### Use destructuring assignment to assign variables from objects
+`var voxel = {x:3.6};`\
+`const {x : a} = voxel;` get the value of `x` in the object `voxel` and copy its value into `a`\
+**Nested objects**\
+`var weather = {today:{mix: 72, max: 83}};`\
+`{today: {max: maxOfToday}} = weather;` destructured twice
 
 
 ## Conditional (Ternary) Operator
