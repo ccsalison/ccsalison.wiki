@@ -87,8 +87,13 @@ __`"my property": "my value"`\
 * `myObject.newProperty`adding a new property in myObject
 * `delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
+## Return
+`return <something exist> || <if something DNE>`
+
 # Javascript Libraries
 * `<variable>.length` find length of string \
+* `Math.random();` generates random number\
+* `Math.floor(Math.random() * 20);` generates random whole number between 0 to 19\
 
 ## Array
 * `newArray.push(["Good"]);` pushes the word Good into the end of the array
