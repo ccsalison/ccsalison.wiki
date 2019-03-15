@@ -11,6 +11,7 @@
 >-globally throughout the whole program
 * `let ourName = "free";` 
 >-only within the scope where you declare that
+>-does not let you declare twice
 * `const pi =3.14;`
 - constant, variable that can never change
 
@@ -87,6 +88,9 @@ __`"my property": "my value"`\
 * `myObject.newProperty`adding a new property in myObject
 * `delete myObject.newProperty`delete a property (in this case, `newProperty`) in the object
 
+## Conditional (Ternary) Operator
+`return <condition> ? <true case> : <false case>;`
+
 ## Return
 `return <something exist> || <if something DNE>`
 
@@ -94,6 +98,8 @@ __`"my property": "my value"`\
 * `<variable>.length` find length of string \
 * `Math.random();` generates random number\
 * `Math.floor(Math.random() * 20);` generates random whole number between 0 to 19\
+* `parseInt();`takes a string and return an integer\
+* `parseInt( str, <base>);`takes a string and return an integer with <base>\
 
 ## Array
 * `newArray.push(["Good"]);` pushes the word Good into the end of the array
