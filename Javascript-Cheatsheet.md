@@ -108,3 +108,8 @@ __`"my property": "my value"`\
 * `newArray.unshift(["Good"]);` pushes the word Good into the beginning of the array
 * `JSON.stingify()` change array into string so that can be printed on screen
 * `myObject.hasOwnProperty()` 
+
+# References
+* https://www.youtube.com/watch?v=PkZNo7MFNFg
+* https://www.youtube.com/watch?v=cFTFtuEQ-10
+* https://www.youtube.com/watch?v=Urwzk6ILvPQ
