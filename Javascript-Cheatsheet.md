@@ -1,9 +1,11 @@
 # Syntax
 
 * camelCase
-
+* `_privateVariable`
+* can code concisely if key and value are the same
 `//` in line comments \
-`/*   */` multi-line comment
+`/*   */` multi-line comment\
+* back ticks can do multi-line string with new line
 
 ### Ways to declare variable
 * `var myName = "Beau";`
@@ -93,7 +95,9 @@ __`"my property": "my value"`\
 `const {x : a} = voxel;` get the value of `x` in the object `voxel` and copy its value into `a`\
 **Nested objects**\
 `var weather = {today:{mix: 72, max: 83}};`\
-`{today: {max: maxOfToday}} = weather;` destructured twice
+`{today: {max: maxOfToday}} = weather;` destructured twice\
+* can use destructuring assignment to assign variables from arrays (3:01:58)
+`const [,, ...arr] = list;`use destructuring assignment with the rest operator to remove first two element
 
 
 ## Conditional (Ternary) Operator
