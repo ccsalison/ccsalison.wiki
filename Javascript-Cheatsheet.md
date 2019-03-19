@@ -70,6 +70,31 @@
 `muFunction(myArray);` passing array into a function\
 `var ourArray = [];`initialize `ourArray` as an empty array
 
+### 8 Methods
+* ** map**
+take the array and have some operation then put the new thing back in the same place
+
+* ** filter**
+checks with given condition if the array object fits the condition? put back array: not put back in the array;
+
+* ** reduce**
+do something with the array and pass it along to the next iteration in the array
+
+* ** some**
+check condition and return boolean if any of array fits the conditions
+
+* ** every**
+check condition and return boolean if ALL of array fits the conditions
+
+* ** find**
+find if array exist? return the array:return undefined;
+
+* ** findIndex**
+like *find*, but instead of returning the item, it will return the index, if not found return -1
+
+* ** forEach**
+loop through each index of the array
+
 ## Switch
 * Uses strict equality-cares about type
 `case 1: `\
@@ -123,6 +148,12 @@ use the spread operator to evaluate arrays in-place\
 * `catch{}` lets you handle the error
 * `finally{}` lets you execute code after trying catch regardless of the results, will always run
 * `throw{}` lets you create custom errors
+
+## Import and Export
+* `import <variable/functions> from "./<file>"` doesn't need extension `.js` because it is assumed, `./` is needed sometimes if it is in the same directory
+* `export` functions or variables so that it is reusable in other file
+* `import * as <object name> from "<filename>"` arterisk `*` can act as wild card
+* `export default`create an export fallback with export default, exporting only one thing in the file, doesn't need to put double quote at the import statement since it is the only import object from the file
 
 # Javascript Libraries
 * `<variable>.length` find length of string \
