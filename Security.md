@@ -98,6 +98,10 @@
 
 ### Wireless security
 
+
+password policies, encryption, network isolation and audit policies. Finally, you will complete labs relating to NAP, protocol security, client and server protection.
+
+
 # References
 * https://www.cybrary.it/2017/08/soc-analyst-interview-preparation/
 * https://www.cmu.edu/iso/aware/presentation/hr-security101.pdf
