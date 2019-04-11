@@ -23,6 +23,7 @@ A site-to-site VPN connects the corporate office to branch offices over the Inte
 ### Reading packets
 ### Common types of attacks
 ### SSL
+### Subnet mask, default gateway
 
 # Intermediate
 ### Wireless security
