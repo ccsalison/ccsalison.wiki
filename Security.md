@@ -70,3 +70,8 @@ password policies, encryption, network isolation and audit policies. Finally, yo
 # References
 * https://www.cybrary.it/2017/08/soc-analyst-interview-preparation/
 * https://www.cmu.edu/iso/aware/presentation/hr-security101.pdf
+
+# Mun
+1. stack buffer overflow vulnerability
+2. Xsrf, Css, SQL injection
+3. RSA
