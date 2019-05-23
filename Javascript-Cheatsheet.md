@@ -171,6 +171,9 @@ use the spread operator to evaluate arrays in-place\
 * `JSON.stingify()` change array into string so that can be printed on screen
 * `myObject.hasOwnProperty()` 
 
+# Commonly used
+`for(var i = 0; i<myarr.length;i++){}`
+
 # References
 * https://www.youtube.com/watch?v=PkZNo7MFNFg
 * https://www.youtube.com/watch?v=cFTFtuEQ-10
