@@ -43,6 +43,10 @@
 ### Updating symbolic link
 `ln -sfn <destination> <source>`
 
+* A command that will look for files with an extension "c", and has the occurrence of the string "apple" in it.
+
+ `find ./ -name "*.c" | xargs grep –i "apple"`
+
 # Linux terms library
 * **Process with controlling terminal**\
 With controlling terminal, process is able to tell kernel which process group is foreground process group (in same session). If there is a foreground process group for a terminal, we can control the foreground process group via the terminal, e.g., Ctrl-C/Ctrl-\ to terminate the foreground process group. (A terminal may have only one foreground process group, or may not have any. To put it precisely, a terminal can only be associated with one process session.)With controlling terminal, kernel is aware of where to deliver terminal-generated signal and terminal input if they are expected by someone. [[Source](https://unix.stackexchange.com/questions/404555/what-is-the-purpose-of-the-controlling-terminal)]
