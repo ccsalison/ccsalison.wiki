@@ -174,6 +174,9 @@ use the spread operator to evaluate arrays in-place\
 # Commonly used
 `for(var i = 0; i<myarr.length;i++){}`
 
+# Useful functions
+`nums.sort((a, b) => a - b)` equals to `return a-b` sort array in ascending order
+
 # References
 * https://www.youtube.com/watch?v=PkZNo7MFNFg
 * https://www.youtube.com/watch?v=cFTFtuEQ-10
