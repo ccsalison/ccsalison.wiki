@@ -10,6 +10,9 @@
 ### Finding Text Within Files
 `grep <this_word> <this_file.txt>`
 
+### Read from the file file.txt and output the tenth line to stdout.
+`sed -n '10p' < file.txt`
+
 ## System
 ### Check disk space
 `df -h .`
